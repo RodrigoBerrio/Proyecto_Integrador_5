@@ -1,0 +1,21 @@
+# Bases de datos
+*.xlsx
+*.csv
+
+# Documentación académica
+*.pptx
+
+# Entornos virtuales
+venv/
+.venv/
+*-venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos temporales de Jupyter
+.ipynb_checkpoints/
+
+# Variables de entorno
+.env
